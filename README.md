@@ -14,7 +14,7 @@ A powerful, user-friendly Python tool for cleaning and optimizing your Windows P
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/pc-cleaner.git
+   git clone https://github.com/Yrashka2025/pc-cleaner.git
    cd pc-cleaner
    ```
 
